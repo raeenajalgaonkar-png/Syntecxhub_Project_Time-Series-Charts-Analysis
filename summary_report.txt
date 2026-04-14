@@ -1,0 +1,45 @@
+==============================================================
+  TIME SERIES & CATEGORY ANALYSIS — SUMMARY REPORT
+==============================================================
+
+── OVERALL METRICS ──────────────────────────────────────
+  Total Revenue         : ₹  148,577.17
+  Avg Monthly Revenue   : ₹    6,190.72
+  Best Month            : 2024-11
+  Best Quarter          : 2024Q4
+
+── CATEGORY BREAKDOWN ───────────────────────────────────
+  Electronics   : ₹ 59,735.79  (40.2%)
+  Furniture     : ₹ 35,317.71  (23.8%)
+  Sports        : ₹ 21,821.02  (14.7%)
+  Clothing      : ₹ 20,039.86  (13.5%)
+  Groceries     : ₹ 11,662.79  (7.8%)
+
+── KEY INSIGHTS ─────────────────────────────────────────
+  • Best-performing category   : Electronics (₹59,736)
+  • Lowest-performing category : Groceries (₹11,663)
+  • Seasonal pattern   : Q4 (Nov–Dec) shows a clear sales spike driven by holiday shopping.
+  • Mid-year uplift    : A secondary peak is visible in Jun–Jul (summer demand).
+  • YoY change         : Revenue grew by 4.9% from 2023 to 2024.
+
+── CHART RATIONALE ──────────────────────────────────────
+  Line Chart   — Used for time series; reveals trends,
+                 seasonality, and momentum over time.
+  Bar Chart    — Used for category comparison; ranks
+                 discrete groups with clear visual length.
+  Pie/Donut    — Used for proportion; communicates each
+                 category's share of total revenue at a
+                 glance.
+  Grouped Bar  — Combines category + year dimensions to
+                 highlight YoY growth or decline per group.
+
+── FORMATTING CHOICES ───────────────────────────────────
+  • Consistent #4361EE (blue) / #F72585 (pink) palette
+    for brand coherence across all charts.
+  • Date axes formatted as 'Mon YYYY' to avoid clutter.
+  • Value annotations on bars and line peaks for quick
+    reading without hovering over the chart.
+  • Donut centre label reduces visual noise vs solid pie.
+  • Light grey gridlines on background (#F8F9FC) ensure
+    charts are presentation-ready without being harsh.
+==============================================================
